@@ -1,3 +1,5 @@
+
+
 # **My Fedora 34 VFIO/GPU Passthrough Guide**
 
 This guide was originally a personal reference, so it is tailored to how I would ideally set up a Virtual Machine (VM) with GPU passthrough, with the intent of being able to play games in a virtualised environment. This guide relies on having two GPUs, one for the host, this can be a Dedicated GPU (dGPU) or Integrated GPU (iGPU), and one for the guest, almost always a Dedicated GPU. Getting GPU acceleration in a VM is easy, however, optimising for high and consistent framerates is something that requires a bit of tweaking.
@@ -346,7 +348,7 @@ sudo usermod -aG kvm,input flux
 Now restart libvirtd
 
 ```
-systemctl restart libvitd
+systemctl restart libvirtd
 ```
 
 <br>
